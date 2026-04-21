@@ -1,51 +1,72 @@
-🚀 Sobre mim
-Sou apaixonado por dados e tecnologia, atualmente atuando como Programador de Sistemas na equipe de dados, focado em ETL e visualização de dados com Power BI. Meu objetivo é me tornar Engenheiro de Dados e, no futuro, atuar com Inteligência Artificial.
+# 🚀 Sobre mim
 
-🎓 Formação:
+Sou profissional de dados com experiência em análise, engenharia e construção de soluções analíticas. Atualmente atuo na área de dados, trabalhando com pipelines, modelagem e desenvolvimento de dashboards para apoiar decisões de negócio.
 
-Criação Digital – Universidade de Caxias do Sul
+Tenho forte atuação em **ETL/ELT, integração de dados e modelagem analítica**, com foco em qualidade, escalabilidade e confiabilidade das informações.
 
-Pós-Graduação em Inteligência Artificial e Machine Learning – PUC Minas
+🎯 Meu objetivo é evoluir como **Engenheiro de Dados**, atuando na construção de arquiteturas modernas de dados e, no futuro, aprofundar minha atuação em **Inteligência Artificial e Machine Learning**.
 
-🛠 Tecnologias & Ferramentas:
+---
 
-Banco de Dados: SQL, Microsoft Dynamics AX
+# 🎓 Formação
 
-Linguagens de Programação: Python, C#, Java, C
+- Bacharelado em Criação Digital – Universidade de Caxias do Sul  
+- Pós-Graduação em Inteligência Artificial e Machine Learning – PUC Minas  
+- Engenharia e Arquitetura de Dados com IA – (em andamento)
 
-BI & Análise de Dados: Power BI
+---
 
-📌 Atualmente Aprendendo: Engenharia de Dados, Machine Learning
+# 🛠 Tecnologias & Ferramentas
 
-💡 Busco contribuir com projetos que envolvam dados, automação e IA, sempre explorando novas tecnologias e desafios.
+### 🔹 Dados & Engenharia
+- SQL  
+- Python (Pandas)  
+- ETL / ELT  
+- Apache Airflow  
+- Data Warehouse / Data Lake  
+- Modelagem Dimensional (Star Schema)  
+- Arquitetura Medallion (Bronze, Silver, Gold)
 
-***  
+### 🔹 BI & Analytics
+- Power BI  
+- Desenvolvimento de Dashboards  
+- Análise de Dados (EDA)  
+- KPIs e Métricas de Negócio  
 
-## My Skill Set  
-<table><tr><td valign="top" width="100%">
+### 🔹 Ferramentas & Outros
+- Git / GitHub  
+- SSIS (SQL Server Integration Services)  
+- APIs e Integração de Dados  
+- Noções de Spark / PySpark  
+- Microsoft Dynamics AX  
 
-<div align="center">  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.tableau.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tableau.svg" alt="Tableau" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://powerbi.microsoft.com/en-us/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powerbi.png" alt="Power Bi" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-<a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="50" /></a>  
-<a href="https://kafka.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_kafka-icon.svg" alt="Kafka" height="50" /></a>  
-<a href="https://hadoop.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_hadoop-icon.svg" alt="Hadoop" height="50" /></a>  
-</div>
+---
 
-</td></tr></table>  
+# 📚 Atualmente Estudando
 
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=gzangalli&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
+- Engenharia de Dados (DataOps, Arquitetura, Escalabilidade)  
+- Machine Learning e aplicações práticas  
+- Processamento distribuído com Spark  
 
-<br/>  
+---
 
+# 💡 Interesses
+
+- Engenharia de Dados  
+- Data Platforms & DataOps  
+- Automação de processos com dados  
+- Inteligência Artificial aplicada a negócio  
+
+---
+
+# 📊 GitHub Stats
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=gzangalli&&style=flat-square" align="center" />
-</div>  
+  <img src="https://github-readme-stats.vercel.app/api?username=gzangalli&show_icons=true&count_private=true&hide_border=true"/>
+</div>
 
-<br/>  
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=gzangalli&&style=flat-square"/>
+</div>
