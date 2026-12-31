@@ -1,72 +1,43 @@
-# 🚀 Sobre mim
+# Olá, eu sou o Gustavo Zangalli 👋
 
-Sou profissional de dados com experiência em análise, engenharia e construção de soluções analíticas. Atualmente atuo na área de dados, trabalhando com pipelines, modelagem e desenvolvimento de dashboards para apoiar decisões de negócio.
+**Analista de Inteligência de Dados** | Analytics Engineering & Engenharia de Dados
 
-Tenho forte atuação em **ETL/ELT, integração de dados e modelagem analítica**, com foco em qualidade, escalabilidade e confiabilidade das informações.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gustavozangalli-0A66C2?style=flat-square)](https://www.linkedin.com/in/gustavozangalli/)
+[![English version](https://img.shields.io/badge/README-English-555555?style=flat-square)](README.en.md)
 
-🎯 Meu objetivo é evoluir como **Engenheiro de Dados**, atuando na construção de arquiteturas modernas de dados e, no futuro, aprofundar minha atuação em **Inteligência Artificial e Machine Learning**.
+Transformo dados em informação confiável para decisões de negócio. Hoje atuo em um time de P&D e inovação, com modelagem de negócio, Power BI e iniciativas de dados e IA. Antes, trabalhei em uma equipe de dados com foco em ETL e visualização.
 
----
+Meu próximo passo é atuar como **Analytics Engineer** ou **Engenheiro de Dados**.
 
-# 🎓 Formação
+## Resultados
 
-- Bacharelado em Criação Digital – Universidade de Caxias do Sul  
-- Pós-Graduação em Inteligência Artificial e Machine Learning – PUC Minas  
-- Engenharia e Arquitetura de Dados com IA – (em andamento)
+- **20 horas por mês** de trabalho manual eliminadas com automações usando LLMs
+- **90% de melhoria** na confiabilidade dos dados
+- **70% de redução** no tempo de processamento
 
----
+## Projetos
 
-# 🛠 Tecnologias & Ferramentas
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [Pipeline ETL de Bitcoin](https://github.com/gzangalli/Pipeline-ETL-Python-Extracao-de-API-Bitcoin) | Coleta a cotação na API da Coinbase a cada 15 segundos, grava no PostgreSQL e exibe em um dashboard. Um agente de IA consulta o banco em linguagem natural. Estudo feito em live da Jornada de Dados. | Python, PostgreSQL, SQLAlchemy, Streamlit, Agno |
+| [Ocorrências aeronáuticas da ANAC](https://github.com/gzangalli/Postgree-Anac-Simples) | Lê dados abertos em JSON, seleciona e padroniza as colunas e carrega no PostgreSQL, comparando psycopg2 e SQLAlchemy. | Python, pandas, PostgreSQL |
+| [Machine Learning](https://github.com/gzangalli/Machine-Learning) | Notebooks de classificação com risco de crédito e dados censitários: árvores de decisão, KNN, Naive Bayes, regressão logística e SVM. | Python, Jupyter |
 
-### 🔹 Dados & Engenharia
-- SQL  
-- Python (Pandas)  
-- ETL / ELT  
-- Apache Airflow  
-- Data Warehouse / Data Lake  
-- Modelagem Dimensional (Star Schema)  
-- Arquitetura Medallion (Bronze, Silver, Gold)
+## Tecnologias
 
-### 🔹 BI & Analytics
-- Power BI  
-- Desenvolvimento de Dashboards  
-- Análise de Dados (EDA)  
-- KPIs e Métricas de Negócio  
+- **Linguagens:** SQL, Python (pandas)
+- **Engenharia de dados:** ETL/ELT, Apache Airflow, SSIS, integração de APIs
+- **Modelagem:** modelagem dimensional (Star Schema), Data Warehouse, arquitetura Medallion
+- **BI:** Power BI, KPIs e métricas de negócio
+- **Plataformas e fontes:** Microsoft Fabric (consumo e modelagem de negócio), SAP, Dynamics AX
+- **Aprofundando:** Spark/PySpark, dbt, DataOps
 
-### 🔹 Ferramentas & Outros
-- Git / GitHub  
-- SSIS (SQL Server Integration Services)  
-- APIs e Integração de Dados  
-- Noções de Spark / PySpark  
-- Microsoft Dynamics AX  
+## Formação
+
+- **Pós-graduação em Engenharia e Arquitetura de Dados com IA**, XP Educação (2026)
+- **Pós-graduação em Inteligência Artificial e Machine Learning**, PUC Minas
+- **Bacharelado em Criação Digital**, Universidade de Caxias do Sul
 
 ---
 
-# 📚 Atualmente Estudando
-
-- Engenharia de Dados (DataOps, Arquitetura, Escalabilidade)  
-- Machine Learning e aplicações práticas  
-- Processamento distribuído com Spark  
-
----
-
-# 💡 Interesses
-
-- Engenharia de Dados  
-- Data Platforms & DataOps  
-- Automação de processos com dados  
-- Inteligência Artificial aplicada a negócio  
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gzangalli&show_icons=true&count_private=true&hide_border=true"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=gzangalli&&style=flat-square"/>
-</div>
+📍 Rio Grande do Sul, Brasil · Vamos conversar pelo [LinkedIn](https://www.linkedin.com/in/gustavozangalli/)
